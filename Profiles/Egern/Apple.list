@@ -1,12 +1,42 @@
-DOMAIN-SUFFIX,cn.apple.com
-DOMAIN-SUFFIX,apple.com.cn
-DOMAIN,api.smoot.apple.cn
-DOMAIN-SUFFIX,cn.ls.apple.com
-DOMAIN-SUFFIX,cn-ssl.ls.apple.com
-DOMAIN,gs-loc-cn.apple.com
-DOMAIN-SUFFIX,icloud.com.cn
-DOMAIN-SUFFIX,gspe19-cn-ssl.ls.apple.com
-DOMAIN,appleintelligencefeedback.care.apple.com
+# ===== App Store 主域 =====
+DOMAIN, apps.apple.com
+DOMAIN, itunes.apple.com
+
+# ===== 购买 / 下载鉴权 API =====
+DOMAIN, buy.itunes.apple.com
+DOMAIN-WILDCARD, p*-buy.itunes.apple.com
+
+# ===== 安装包下载 CDN（iOS / Mac App Store） =====
+DOMAIN, iosapps.itunes.apple.com
+DOMAIN, osxapps.itunes.apple.com
+
+# ===== 系统更新（目录与安装包，动辄数 GB） =====
+DOMAIN, mesu.apple.com
+DOMAIN, gdmf.apple.com
+DOMAIN, appldnld.apple.com
+DOMAIN, swcdn.apple.com
+DOMAIN, swdist.apple.com
+DOMAIN, swscan.apple.com
+DOMAIN, oscdn.apple.com
+
+# ===== 证书校验（影响 App 启动与签名验证延迟） =====
+DOMAIN, ocsp.apple.com
+DOMAIN, ocsp2.apple.com
+DOMAIN, valid.apple.com
+DOMAIN, crl.apple.com
+
+# ===== 商店与基础服务 API =====
+DOMAIN, amp-api.apps.apple.com
+DOMAIN, init.itunes.apple.com
+DOMAIN, play.itunes.apple.com
+DOMAIN, se.itunes.apple.com
+DOMAIN, bag.itunes.apple.com
+DOMAIN, xp.apple.com
+DOMAIN, configuration.apple.com
+DOMAIN, weather-data.apple.com
+
+
+# ===== IP-CIDR =====
 IP-CIDR,139.178.128.0/18,no-resolve
 IP-CIDR,144.178.0.0/19,no-resolve
 IP-CIDR,144.178.36.0/22,no-resolve
