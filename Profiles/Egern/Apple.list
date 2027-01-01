@@ -1,42 +1,22 @@
-# ===== App Store 主域 =====
-DOMAIN, apps.apple.com
-DOMAIN, itunes.apple.com
-
-# ===== 购买 / 下载鉴权 API =====
-DOMAIN, buy.itunes.apple.com
-DOMAIN-WILDCARD, p*-buy.itunes.apple.com
-
-# ===== 安装包下载 CDN（iOS / Mac App Store） =====
-DOMAIN, iosapps.itunes.apple.com
-DOMAIN, osxapps.itunes.apple.com
-
-# ===== 系统更新（目录与安装包，动辄数 GB） =====
-DOMAIN, mesu.apple.com
-DOMAIN, gdmf.apple.com
-DOMAIN, appldnld.apple.com
-DOMAIN, swcdn.apple.com
-DOMAIN, swdist.apple.com
-DOMAIN, swscan.apple.com
-DOMAIN, oscdn.apple.com
-
-# ===== 证书校验（影响 App 启动与签名验证延迟） =====
-DOMAIN, ocsp.apple.com
-DOMAIN, ocsp2.apple.com
-DOMAIN, valid.apple.com
-DOMAIN, crl.apple.com
-
-# ===== 商店与基础服务 API =====
-DOMAIN, amp-api.apps.apple.com
-DOMAIN, init.itunes.apple.com
-DOMAIN, play.itunes.apple.com
-DOMAIN, se.itunes.apple.com
-DOMAIN, bag.itunes.apple.com
-DOMAIN, xp.apple.com
-DOMAIN, configuration.apple.com
-DOMAIN, weather-data.apple.com
-
-
-# ===== IP-CIDR =====
+DOMAIN,apple.comscoreresearch.com
+DOMAIN-SUFFIX,aaplimg.com
+DOMAIN-SUFFIX,akadns.net
+DOMAIN-SUFFIX,apple-cloudkit.com
+DOMAIN-SUFFIX,apple-dns.net
+DOMAIN-SUFFIX,apple-mapkit.com
+DOMAIN-SUFFIX,apple.co
+DOMAIN-SUFFIX,apple.com
+DOMAIN-SUFFIX,apple.com.cn
+DOMAIN-SUFFIX,apple.news
+DOMAIN-SUFFIX,appstore.com
+DOMAIN-SUFFIX,cdn-apple.com
+DOMAIN-SUFFIX,crashlytics.com
+DOMAIN-SUFFIX,icloud-content.com
+DOMAIN-SUFFIX,icloud.com
+DOMAIN-SUFFIX,icloud.com.cn
+DOMAIN-SUFFIX,itunes.com
+DOMAIN-SUFFIX,me.com
+DOMAIN-SUFFIX,mzstatic.com
 IP-CIDR,139.178.128.0/18,no-resolve
 IP-CIDR,144.178.0.0/19,no-resolve
 IP-CIDR,144.178.36.0/22,no-resolve
